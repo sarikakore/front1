@@ -1,0 +1,23 @@
+.navbar a
+{
+  color: black;
+  font-size: 18px;
+  margin-right: 20px;
+  text-decoration: none;
+}
+.d
+{
+  height: 80vh;
+}
+.prod_link
+{
+  text-decoration: none;
+  color: black;
+}
+.img-fix
+{
+  height: 250px;
+  width:300px;
+  object-fit: contain;
+  object-position: center;
+}
